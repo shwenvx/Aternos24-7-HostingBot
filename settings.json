@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "aetherionsmp-B2hy.aternos.me:13168",
+    "port": 13168,
     "version": "",
     "try-creative": false
   },
